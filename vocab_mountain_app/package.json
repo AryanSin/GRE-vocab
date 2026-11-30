@@ -1,0 +1,28 @@
+{
+  "name": "vocab-mountain-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo for Vocab Mountain vocabulary retention & testing platform",
+  "type": "module",
+  "scripts": {
+    "start": "node apps/server/src/index.js",
+    "dev": "node apps/server/src/index.js",
+    "dev:server": "node apps/server/src/index.js",
+    "db:seed": "node apps/server/src/seed.js",
+    "docker:up": "docker compose up --build",
+    "docker:db": "docker compose up db -d",
+    "docker:down": "docker compose down"
+  },
+  "keywords": [
+    "vocabulary",
+    "gre",
+    "vocab-mountain",
+    "spaced-repetition",
+    "monorepo"
+  ],
+  "author": "Aryan Singhal",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

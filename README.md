@@ -76,3 +76,18 @@ source .venv/bin/activate
 python build_dataset.py
 ```
 This updates `web/data.json` and `web/data.js`.
+
+---
+
+## 🏔️ Vocab Mountain App (GregMat Cumulative Testing)
+
+To run the interactive **Vocab Mountain** testing platform with cumulative day progression, persistent PostgreSQL/SQLite storage, personal notes, and hotkey ratings:
+
+```bash
+./start_vocab_mountain.sh
+```
+Or with Docker Compose:
+```bash
+cd vocab_mountain_app && docker compose up --build
+```
+Access the application at `http://localhost:4000`. Full documentation in [vocab_mountain_app/README.md](file:///home/aryansinghal/Desktop/vocab/vocab_mountain_app/README.md).
