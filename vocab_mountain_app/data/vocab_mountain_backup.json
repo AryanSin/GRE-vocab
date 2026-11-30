@@ -1,0 +1,3925 @@
+{
+  "version": "1.0.0",
+  "exportedAt": "2026-11-30T16:50:04.549Z",
+  "sourceEngine": "postgres",
+  "summary": {
+    "totalNotes": 72,
+    "totalReviews": 347,
+    "currentDay": 10
+  },
+  "settings": {
+    "current_day": 10,
+    "filter_show": "all",
+    "filter_order": "default",
+    "close_def_on_nav": false,
+    "center_def": true,
+    "show_prev_color": true,
+    "auto_advance": true
+  },
+  "notes": [
+    {
+      "slug": "capricious",
+      "title": "capricious",
+      "groupNumber": 1,
+      "notes": "French => capricieux => whim or fancy"
+    },
+    {
+      "slug": "didactic",
+      "title": "didactic",
+      "groupNumber": 1,
+      "notes": "Greek => didaktikós => apt at teaching or instructive"
+    },
+    {
+      "slug": "insipid",
+      "title": "insipid",
+      "groupNumber": 1,
+      "notes": "links to humdrum and banal"
+    },
+    {
+      "slug": "obsequious",
+      "title": "obsequious",
+      "groupNumber": 1,
+      "notes": "Latin => obsequiosus => obedient"
+    },
+    {
+      "slug": "puerile",
+      "title": "puerile",
+      "groupNumber": 1,
+      "notes": "Latin => Puer => Child or boy"
+    },
+    {
+      "slug": "quixotic",
+      "title": "quixotic",
+      "groupNumber": 1,
+      "notes": "Don Quixote origin => goes on journey to be a good knight and help people and shit."
+    },
+    {
+      "slug": "alacrity",
+      "title": "alacrity",
+      "groupNumber": 2,
+      "notes": "Latin => alacritas => liveliness, ardor, or eager mood"
+    },
+    {
+      "slug": "ambivalent",
+      "title": "ambivalent",
+      "groupNumber": 2,
+      "notes": "latin => both (ambi) strong (valere/valentia) (both sides pulling are strong)"
+    },
+    {
+      "slug": "ameliorate",
+      "title": "ameliorate",
+      "groupNumber": 2,
+      "notes": "Latin => melior => better"
+    },
+    {
+      "slug": "anachronistic",
+      "title": "anachronistic",
+      "groupNumber": 2,
+      "notes": "ana + chrono + istic"
+    },
+    {
+      "slug": "avaricious",
+      "title": "avaricious",
+      "groupNumber": 2,
+      "notes": "avarice means greed so this should have been obvious you dumb shit"
+    },
+    {
+      "slug": "banal",
+      "title": "banal",
+      "groupNumber": 2,
+      "notes": "links to humdrum and insipid"
+    },
+    {
+      "slug": "benign",
+      "title": "benign",
+      "groupNumber": 2,
+      "notes": "links to congenial"
+    },
+    {
+      "slug": "calumny",
+      "title": "calumny",
+      "groupNumber": 2,
+      "notes": "challenge => challenge sm1 reputation kind of"
+    },
+    {
+      "slug": "castigate",
+      "title": "castigate",
+      "groupNumber": 2,
+      "notes": "Latin => castigare => to correct, set right, or purify"
+    },
+    {
+      "slug": "construe",
+      "title": "construe",
+      "groupNumber": 2,
+      "notes": "to build up or pile together"
+    },
+    {
+      "slug": "contrite",
+      "title": "contrite",
+      "groupNumber": 2,
+      "notes": "con (\"with\" or \"together\") terere (\"to rub\" or \"to thresh\")"
+    },
+    {
+      "slug": "demur",
+      "title": "demur",
+      "groupNumber": 2,
+      "notes": "Latin => demorari => to linger, loiter, or delay"
+    },
+    {
+      "slug": "incredulous",
+      "title": "incredulous",
+      "groupNumber": 2,
+      "notes": "Latin => incredulus =>  \"unbelieving\" or \"not trusting\"\nin means not \ncredulous related to credit (credit relate to trust sm1)"
+    },
+    {
+      "slug": "anomalous",
+      "title": "anomalous",
+      "groupNumber": 3,
+      "notes": "originating from anomaly"
+    },
+    {
+      "slug": "antipathy",
+      "title": "antipathy",
+      "groupNumber": 3,
+      "notes": "extreme form of apathy"
+    },
+    {
+      "slug": "artless",
+      "title": "artless",
+      "groupNumber": 3,
+      "notes": "links to austere and ingenuous from earlier."
+    },
+    {
+      "slug": "ascetic",
+      "title": "ascetic",
+      "groupNumber": 3,
+      "notes": "links to austere from earlier."
+    },
+    {
+      "slug": "assuage",
+      "title": "assuage",
+      "groupNumber": 3,
+      "notes": "Latin => sweet \nplacate link"
+    },
+    {
+      "slug": "bucolic",
+      "title": "bucolic",
+      "groupNumber": 3,
+      "notes": "Greek => boukolos => cowherd"
+    },
+    {
+      "slug": "burgeon",
+      "title": "burgeon",
+      "groupNumber": 3,
+      "notes": "anglo english or french => to bud or to sprout"
+    },
+    {
+      "slug": "canonize",
+      "title": "canonize",
+      "groupNumber": 3,
+      "notes": "canon => related to church\nrelates to deify from earlier"
+    },
+    {
+      "slug": "censure",
+      "title": "censure",
+      "groupNumber": 3,
+      "notes": "Latin word censura, meaning an assessment, judgment, or the office of a censor"
+    },
+    {
+      "slug": "cogent",
+      "title": "cogent",
+      "groupNumber": 3,
+      "notes": "latin => to force or drive together"
+    },
+    {
+      "slug": "compelling",
+      "title": "compelling",
+      "groupNumber": 3,
+      "notes": "links to cogent"
+    },
+    {
+      "slug": "copious",
+      "title": "copious",
+      "groupNumber": 3,
+      "notes": "kinda similar to abound but adjective here"
+    },
+    {
+      "slug": "cosmopolitan",
+      "title": "cosmopolitan",
+      "groupNumber": 3,
+      "notes": "Greek words kosmos (meaning \"world\" or \"universe\") and polites (meaning \"citizen\")"
+    },
+    {
+      "slug": "desultory",
+      "title": "desultory",
+      "groupNumber": 3,
+      "notes": "Latin word desultor, which meant a circus rider who jumped from one galloping horse to another"
+    },
+    {
+      "slug": "dilatory",
+      "title": "dilatory",
+      "groupNumber": 3,
+      "notes": "dilute?"
+    },
+    {
+      "slug": "equivocate",
+      "title": "equivocate",
+      "groupNumber": 3,
+      "notes": "equally vocate for both sides"
+    },
+    {
+      "slug": "prodigal",
+      "title": "prodigal",
+      "groupNumber": 3,
+      "notes": "related to spendthrift"
+    },
+    {
+      "slug": "verbose",
+      "title": "verbose",
+      "groupNumber": 3,
+      "notes": "loquacious related"
+    },
+    {
+      "slug": "approbation",
+      "title": "approbation",
+      "groupNumber": 4,
+      "notes": "ad- (meaning \"to\") and probare (meaning \"to try or test,\" derived from probus, meaning \"honest,\" \"genuine,\" or \"good\")."
+    },
+    {
+      "slug": "disparate",
+      "title": "disparate",
+      "groupNumber": 4,
+      "notes": "Latin => disparāre =>  to divide, separate off, or make different"
+    },
+    {
+      "slug": "enervate",
+      "title": "enervate",
+      "groupNumber": 4,
+      "notes": "Prefix (e- / ex-): Means \"out of\" or \"from\".Root (nervus): Means \"sinew,\" \"tendon,\" or \"nerve\".Combined meaning: Literally \"out of sinew\" or \"deprived of strength/muscle\""
+    },
+    {
+      "slug": "garrulous",
+      "title": "garrulous",
+      "groupNumber": 4,
+      "notes": "verbose and loquacious linked"
+    },
+    {
+      "slug": "inimical",
+      "title": "inimical",
+      "groupNumber": 4,
+      "notes": "Latin => inimicus => \"enemy\" or \"unfriendly\"."
+    },
+    {
+      "slug": "mitigate",
+      "title": "mitigate",
+      "groupNumber": 4,
+      "notes": "placate, assusage link"
+    },
+    {
+      "slug": "paradigmatic",
+      "title": "paradigmatic",
+      "groupNumber": 4,
+      "notes": "Greek => paradeigma, meaning \"pattern\" or \"model\" (paradigm)"
+    },
+    {
+      "slug": "polemical",
+      "title": "polemical",
+      "groupNumber": 4,
+      "notes": "Greek word polemikos, which means \"warlike\" or \"hostile,\" derived from polemos, meaning \"war\"."
+    },
+    {
+      "slug": "profundity",
+      "title": "profundity",
+      "groupNumber": 4,
+      "notes": "profound related?"
+    },
+    {
+      "slug": "punctilious",
+      "title": "punctilious",
+      "groupNumber": 4,
+      "notes": "positive version of pedantic"
+    },
+    {
+      "slug": "recondite",
+      "title": "recondite",
+      "groupNumber": 4,
+      "notes": "related to arcane"
+    },
+    {
+      "slug": "tranquil",
+      "title": "tranquil",
+      "groupNumber": 4,
+      "notes": "linked to placid"
+    },
+    {
+      "slug": "vacillate",
+      "title": "vacillate",
+      "groupNumber": 4,
+      "notes": "Latin => vacillare => to sway to and fro"
+    },
+    {
+      "slug": "clangor",
+      "title": "clangor",
+      "groupNumber": 5,
+      "notes": "related to cacophonous in a way"
+    },
+    {
+      "slug": "enigmatic",
+      "title": "enigmatic",
+      "groupNumber": 5,
+      "notes": "ancient Greek => ainigma => a dark saying, riddle, or mystery."
+    },
+    {
+      "slug": "fanciful",
+      "title": "fanciful",
+      "groupNumber": 5,
+      "notes": "related to quixotic"
+    },
+    {
+      "slug": "imperious",
+      "title": "imperious",
+      "groupNumber": 5,
+      "notes": "imperial related"
+    },
+    {
+      "slug": "laudable",
+      "title": "laudable",
+      "groupNumber": 5,
+      "notes": "applaudable?"
+    },
+    {
+      "slug": "panache",
+      "title": "panache",
+      "groupNumber": 5,
+      "notes": "Latin pinnaculum => pinnacle/peak"
+    },
+    {
+      "slug": "prosaic",
+      "title": "prosaic",
+      "groupNumber": 5,
+      "notes": "humdrum, insipid, banal related"
+    },
+    {
+      "slug": "restive",
+      "title": "restive",
+      "groupNumber": 5,
+      "notes": "anxious kind of"
+    },
+    {
+      "slug": "arbitrary",
+      "title": "arbitrary",
+      "groupNumber": 7,
+      "notes": "linked to capricious"
+    },
+    {
+      "slug": "archaic",
+      "title": "archaic",
+      "groupNumber": 7,
+      "notes": "linked to anachronistic"
+    },
+    {
+      "slug": "clamorous",
+      "title": "clamorous",
+      "groupNumber": 7,
+      "notes": "linked to raucous"
+    },
+    {
+      "slug": "insular",
+      "title": "insular",
+      "groupNumber": 7,
+      "notes": "comes from the Latin word insularis, which means \"of or belonging to an island\""
+    },
+    {
+      "slug": "neophyte",
+      "title": "neophyte",
+      "groupNumber": 7,
+      "notes": "Greek word neophytos, which literally means \"newly planted\" (from neos meaning \"new\" and phytos meaning \"grown\" or \"planted\")."
+    },
+    {
+      "slug": "soporific",
+      "title": "soporific",
+      "groupNumber": 7,
+      "notes": "Latin word sopor, which means \"deep sleep,\" combined with a suffix meaning \"to make\""
+    },
+    {
+      "slug": "tendentious",
+      "title": "tendentious",
+      "groupNumber": 7,
+      "notes": "tendency linked."
+    },
+    {
+      "slug": "gainsay",
+      "title": "gainsay",
+      "groupNumber": 8,
+      "notes": "say against"
+    },
+    {
+      "slug": "perfidy",
+      "title": "perfidy",
+      "groupNumber": 8,
+      "notes": "French => treachery"
+    },
+    {
+      "slug": "pugnacious",
+      "title": "pugnacious",
+      "groupNumber": 8,
+      "notes": "pug => small dog => agressive"
+    },
+    {
+      "slug": "sagacious",
+      "title": "sagacious",
+      "groupNumber": 8,
+      "notes": "linked to prudent"
+    },
+    {
+      "slug": "vapid",
+      "title": "vapid",
+      "groupNumber": 8,
+      "notes": "dull or lifeless"
+    },
+    {
+      "slug": "edify",
+      "title": "edify",
+      "groupNumber": 9,
+      "notes": "Latin verb aedificare (\"to build\" or \"to construct\"),"
+    },
+    {
+      "slug": "irascible",
+      "title": "irascible",
+      "groupNumber": 9,
+      "notes": "prone to anger => ire"
+    }
+  ],
+  "reviews": [
+    {
+      "wordSlug": "abound",
+      "wordTitle": "abound",
+      "groupNumber": 1,
+      "dayNumber": 1,
+      "status": "W",
+      "bookmarked": false,
+      "reviewCount": 21,
+      "updatedAt": "2026-11-30T16:48:10.454Z"
+    },
+    {
+      "wordSlug": "abound",
+      "wordTitle": "abound",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T16:33:30.990Z"
+    },
+    {
+      "wordSlug": "amorphous",
+      "wordTitle": "amorphous",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:48.616Z"
+    },
+    {
+      "wordSlug": "austere",
+      "wordTitle": "austere",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:05:01.125Z"
+    },
+    {
+      "wordSlug": "belie",
+      "wordTitle": "belie",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:05:09.835Z"
+    },
+    {
+      "wordSlug": "capricious",
+      "wordTitle": "capricious",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:05:13.760Z"
+    },
+    {
+      "wordSlug": "cerebral",
+      "wordTitle": "cerebral",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:05:19.521Z"
+    },
+    {
+      "wordSlug": "congenial",
+      "wordTitle": "congenial",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:05:56.568Z"
+    },
+    {
+      "wordSlug": "conspicuous",
+      "wordTitle": "conspicuous",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:00.229Z"
+    },
+    {
+      "wordSlug": "cursory",
+      "wordTitle": "cursory",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:02.550Z"
+    },
+    {
+      "wordSlug": "daunting",
+      "wordTitle": "daunting",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:06.151Z"
+    },
+    {
+      "wordSlug": "deify",
+      "wordTitle": "deify",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:08.132Z"
+    },
+    {
+      "wordSlug": "didactic",
+      "wordTitle": "didactic",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:15.970Z"
+    },
+    {
+      "wordSlug": "disseminate",
+      "wordTitle": "disseminate",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:18.946Z"
+    },
+    {
+      "wordSlug": "feasible",
+      "wordTitle": "feasible",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:21.031Z"
+    },
+    {
+      "wordSlug": "flout",
+      "wordTitle": "flout",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:24.772Z"
+    },
+    {
+      "wordSlug": "homogeneous",
+      "wordTitle": "homogeneous",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:28.832Z"
+    },
+    {
+      "wordSlug": "humdrum",
+      "wordTitle": "humdrum",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:30.693Z"
+    },
+    {
+      "wordSlug": "insipid",
+      "wordTitle": "insipid",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-27T12:06:38.218Z"
+    },
+    {
+      "wordSlug": "loquacious",
+      "wordTitle": "loquacious",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:42.346Z"
+    },
+    {
+      "wordSlug": "misanthropic",
+      "wordTitle": "misanthropic",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:47.032Z"
+    },
+    {
+      "wordSlug": "misnomer",
+      "wordTitle": "misnomer",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:50.124Z"
+    },
+    {
+      "wordSlug": "negligent",
+      "wordTitle": "negligent",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:06:56.165Z"
+    },
+    {
+      "wordSlug": "obsequious",
+      "wordTitle": "obsequious",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:02.609Z"
+    },
+    {
+      "wordSlug": "placate",
+      "wordTitle": "placate",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:06.332Z"
+    },
+    {
+      "wordSlug": "proclivity",
+      "wordTitle": "proclivity",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:09.814Z"
+    },
+    {
+      "wordSlug": "puerile",
+      "wordTitle": "puerile",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:11.286Z"
+    },
+    {
+      "wordSlug": "quixotic",
+      "wordTitle": "quixotic",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:14.017Z"
+    },
+    {
+      "wordSlug": "spendthrift",
+      "wordTitle": "spendthrift",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:17.781Z"
+    },
+    {
+      "wordSlug": "taciturn",
+      "wordTitle": "taciturn",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:23.834Z"
+    },
+    {
+      "wordSlug": "wary",
+      "wordTitle": "wary",
+      "groupNumber": 1,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:07:27.576Z"
+    },
+    {
+      "wordSlug": "adulterate",
+      "wordTitle": "adulterate",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:04.833Z"
+    },
+    {
+      "wordSlug": "advocate",
+      "wordTitle": "advocate",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:09.514Z"
+    },
+    {
+      "wordSlug": "aggrandize",
+      "wordTitle": "aggrandize",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:14.663Z"
+    },
+    {
+      "wordSlug": "alacrity",
+      "wordTitle": "alacrity",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:26.326Z"
+    },
+    {
+      "wordSlug": "ambivalent",
+      "wordTitle": "ambivalent",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:34.602Z"
+    },
+    {
+      "wordSlug": "ameliorate",
+      "wordTitle": "ameliorate",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:40.883Z"
+    },
+    {
+      "wordSlug": "amenable",
+      "wordTitle": "amenable",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:48.179Z"
+    },
+    {
+      "wordSlug": "anachronistic",
+      "wordTitle": "anachronistic",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:54.724Z"
+    },
+    {
+      "wordSlug": "audacious",
+      "wordTitle": "audacious",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:58.730Z"
+    },
+    {
+      "wordSlug": "avaricious",
+      "wordTitle": "avaricious",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:58:06.300Z"
+    },
+    {
+      "wordSlug": "banal",
+      "wordTitle": "banal",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:58:11.348Z"
+    },
+    {
+      "wordSlug": "benign",
+      "wordTitle": "benign",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:58:25.321Z"
+    },
+    {
+      "wordSlug": "brazen",
+      "wordTitle": "brazen",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:58:28.906Z"
+    },
+    {
+      "wordSlug": "calumny",
+      "wordTitle": "calumny",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:58:31.978Z"
+    },
+    {
+      "wordSlug": "candid",
+      "wordTitle": "candid",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:03:33.307Z"
+    },
+    {
+      "wordSlug": "castigate",
+      "wordTitle": "castigate",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:03:37.722Z"
+    },
+    {
+      "wordSlug": "caustic",
+      "wordTitle": "caustic",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:03:41.151Z"
+    },
+    {
+      "wordSlug": "construe",
+      "wordTitle": "construe",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:03:44.635Z"
+    },
+    {
+      "wordSlug": "contrite",
+      "wordTitle": "contrite",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-27T12:03:58.157Z"
+    },
+    {
+      "wordSlug": "convoluted",
+      "wordTitle": "convoluted",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:01.891Z"
+    },
+    {
+      "wordSlug": "covet",
+      "wordTitle": "covet",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:04.659Z"
+    },
+    {
+      "wordSlug": "craven",
+      "wordTitle": "craven",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-27T12:04:16.602Z"
+    },
+    {
+      "wordSlug": "decorum",
+      "wordTitle": "decorum",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:20.047Z"
+    },
+    {
+      "wordSlug": "deft",
+      "wordTitle": "deft",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:22.567Z"
+    },
+    {
+      "wordSlug": "demur",
+      "wordTitle": "demur",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:24.825Z"
+    },
+    {
+      "wordSlug": "derivative",
+      "wordTitle": "derivative",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:27.556Z"
+    },
+    {
+      "wordSlug": "desiccate",
+      "wordTitle": "desiccate",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:28.632Z"
+    },
+    {
+      "wordSlug": "diatribe",
+      "wordTitle": "diatribe",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:31.019Z"
+    },
+    {
+      "wordSlug": "incredulous",
+      "wordTitle": "incredulous",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:40.842Z"
+    },
+    {
+      "wordSlug": "ingenuous",
+      "wordTitle": "ingenuous",
+      "groupNumber": 2,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T12:04:43.831Z"
+    },
+    {
+      "wordSlug": "abate",
+      "wordTitle": "abate",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:57.935Z"
+    },
+    {
+      "wordSlug": "abjure",
+      "wordTitle": "abjure",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:47:00.717Z"
+    },
+    {
+      "wordSlug": "anomalous",
+      "wordTitle": "anomalous",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:47:05.952Z"
+    },
+    {
+      "wordSlug": "antipathy",
+      "wordTitle": "antipathy",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:47:09.354Z"
+    },
+    {
+      "wordSlug": "arcane",
+      "wordTitle": "arcane",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:47:13.868Z"
+    },
+    {
+      "wordSlug": "arduous",
+      "wordTitle": "arduous",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:10:21.933Z"
+    },
+    {
+      "wordSlug": "artless",
+      "wordTitle": "artless",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:10:35.358Z"
+    },
+    {
+      "wordSlug": "ascetic",
+      "wordTitle": "ascetic",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:10:50.655Z"
+    },
+    {
+      "wordSlug": "assuage",
+      "wordTitle": "assuage",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:10:54.524Z"
+    },
+    {
+      "wordSlug": "betray",
+      "wordTitle": "betray",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:11:02.836Z"
+    },
+    {
+      "wordSlug": "bucolic",
+      "wordTitle": "bucolic",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:11:10.344Z"
+    },
+    {
+      "wordSlug": "burgeon",
+      "wordTitle": "burgeon",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:11:19.541Z"
+    },
+    {
+      "wordSlug": "cacophonous",
+      "wordTitle": "cacophonous",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:11:20.884Z"
+    },
+    {
+      "wordSlug": "canonize",
+      "wordTitle": "canonize",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T08:11:24.552Z"
+    },
+    {
+      "wordSlug": "censure",
+      "wordTitle": "censure",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:16.911Z"
+    },
+    {
+      "wordSlug": "chicanery",
+      "wordTitle": "chicanery",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:20.853Z"
+    },
+    {
+      "wordSlug": "coalesce",
+      "wordTitle": "coalesce",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:28.734Z"
+    },
+    {
+      "wordSlug": "cogent",
+      "wordTitle": "cogent",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:32.751Z"
+    },
+    {
+      "wordSlug": "compelling",
+      "wordTitle": "compelling",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:40.076Z"
+    },
+    {
+      "wordSlug": "contend",
+      "wordTitle": "contend",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 3,
+      "updatedAt": "2026-11-27T11:40:50.724Z"
+    },
+    {
+      "wordSlug": "copious",
+      "wordTitle": "copious",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:54.162Z"
+    },
+    {
+      "wordSlug": "cosmopolitan",
+      "wordTitle": "cosmopolitan",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:40:59.047Z"
+    },
+    {
+      "wordSlug": "deference",
+      "wordTitle": "deference",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:41:08.415Z"
+    },
+    {
+      "wordSlug": "desultory",
+      "wordTitle": "desultory",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:41:12.467Z"
+    },
+    {
+      "wordSlug": "diffident",
+      "wordTitle": "diffident",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:56:39.850Z"
+    },
+    {
+      "wordSlug": "dilatory",
+      "wordTitle": "dilatory",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:56:45.769Z"
+    },
+    {
+      "wordSlug": "equivocate",
+      "wordTitle": "equivocate",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:56:43.293Z"
+    },
+    {
+      "wordSlug": "polarize",
+      "wordTitle": "polarize",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:56:56.799Z"
+    },
+    {
+      "wordSlug": "prodigal",
+      "wordTitle": "prodigal",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:56:59.113Z"
+    },
+    {
+      "wordSlug": "verbose",
+      "wordTitle": "verbose",
+      "groupNumber": 3,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-27T11:57:01.190Z"
+    },
+    {
+      "wordSlug": "abstain",
+      "wordTitle": "abstain",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:43:41.139Z"
+    },
+    {
+      "wordSlug": "approbation",
+      "wordTitle": "approbation",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:43:44.697Z"
+    },
+    {
+      "wordSlug": "cherish",
+      "wordTitle": "cherish",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:43:49.095Z"
+    },
+    {
+      "wordSlug": "corroborate",
+      "wordTitle": "corroborate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:43:52.477Z"
+    },
+    {
+      "wordSlug": "disparate",
+      "wordTitle": "disparate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:43:58.673Z"
+    },
+    {
+      "wordSlug": "emulate",
+      "wordTitle": "emulate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:02.322Z"
+    },
+    {
+      "wordSlug": "enervate",
+      "wordTitle": "enervate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:07.355Z"
+    },
+    {
+      "wordSlug": "ephemeral",
+      "wordTitle": "ephemeral",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:12.307Z"
+    },
+    {
+      "wordSlug": "fervid",
+      "wordTitle": "fervid",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:24.956Z"
+    },
+    {
+      "wordSlug": "garrulous",
+      "wordTitle": "garrulous",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:31.408Z"
+    },
+    {
+      "wordSlug": "incendiary",
+      "wordTitle": "incendiary",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:37.625Z"
+    },
+    {
+      "wordSlug": "inimical",
+      "wordTitle": "inimical",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:41.426Z"
+    },
+    {
+      "wordSlug": "intimate",
+      "wordTitle": "intimate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:46.714Z"
+    },
+    {
+      "wordSlug": "invigorate",
+      "wordTitle": "invigorate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:50.699Z"
+    },
+    {
+      "wordSlug": "mitigate",
+      "wordTitle": "mitigate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:44:54.317Z"
+    },
+    {
+      "wordSlug": "obsolete",
+      "wordTitle": "obsolete",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:00.344Z"
+    },
+    {
+      "wordSlug": "opaque",
+      "wordTitle": "opaque",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:08.129Z"
+    },
+    {
+      "wordSlug": "paradigmatic",
+      "wordTitle": "paradigmatic",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:14.549Z"
+    },
+    {
+      "wordSlug": "pedantic",
+      "wordTitle": "pedantic",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:25.156Z"
+    },
+    {
+      "wordSlug": "placid",
+      "wordTitle": "placid",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:32.172Z"
+    },
+    {
+      "wordSlug": "polemical",
+      "wordTitle": "polemical",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:48.884Z"
+    },
+    {
+      "wordSlug": "precipitate",
+      "wordTitle": "precipitate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:45:56.917Z"
+    },
+    {
+      "wordSlug": "profundity",
+      "wordTitle": "profundity",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:14.338Z"
+    },
+    {
+      "wordSlug": "prophetic",
+      "wordTitle": "prophetic",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:16.945Z"
+    },
+    {
+      "wordSlug": "prudent",
+      "wordTitle": "prudent",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:20.127Z"
+    },
+    {
+      "wordSlug": "punctilious",
+      "wordTitle": "punctilious",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:23.435Z"
+    },
+    {
+      "wordSlug": "recondite",
+      "wordTitle": "recondite",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:29.624Z"
+    },
+    {
+      "wordSlug": "scrupulous",
+      "wordTitle": "scrupulous",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:35.666Z"
+    },
+    {
+      "wordSlug": "tranquil",
+      "wordTitle": "tranquil",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:37.678Z"
+    },
+    {
+      "wordSlug": "vacillate",
+      "wordTitle": "vacillate",
+      "groupNumber": 4,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:46:43.870Z"
+    },
+    {
+      "wordSlug": "aloof",
+      "wordTitle": "aloof",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:14:36.246Z"
+    },
+    {
+      "wordSlug": "clangor",
+      "wordTitle": "clangor",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:14:40.691Z"
+    },
+    {
+      "wordSlug": "conventional",
+      "wordTitle": "conventional",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:14:52.613Z"
+    },
+    {
+      "wordSlug": "debunk",
+      "wordTitle": "debunk",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:14:56.027Z"
+    },
+    {
+      "wordSlug": "diminutive",
+      "wordTitle": "diminutive",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:14:59.314Z"
+    },
+    {
+      "wordSlug": "discernible",
+      "wordTitle": "discernible",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:06.720Z"
+    },
+    {
+      "wordSlug": "enigmatic",
+      "wordTitle": "enigmatic",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:14.728Z"
+    },
+    {
+      "wordSlug": "estranged",
+      "wordTitle": "estranged",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:18.799Z"
+    },
+    {
+      "wordSlug": "extravagant",
+      "wordTitle": "extravagant",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:31.864Z"
+    },
+    {
+      "wordSlug": "fanciful",
+      "wordTitle": "fanciful",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:39.652Z"
+    },
+    {
+      "wordSlug": "frivolous",
+      "wordTitle": "frivolous",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:15:56.390Z"
+    },
+    {
+      "wordSlug": "heterogeneous",
+      "wordTitle": "heterogeneous",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T07:16:03.270Z"
+    },
+    {
+      "wordSlug": "imperious",
+      "wordTitle": "imperious",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:22:38.037Z"
+    },
+    {
+      "wordSlug": "impertinent",
+      "wordTitle": "impertinent",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:22:50.151Z"
+    },
+    {
+      "wordSlug": "invasive",
+      "wordTitle": "invasive",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:23:01.735Z"
+    },
+    {
+      "wordSlug": "irresolute",
+      "wordTitle": "irresolute",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:23:06.726Z"
+    },
+    {
+      "wordSlug": "laudable",
+      "wordTitle": "laudable",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:23:09.653Z"
+    },
+    {
+      "wordSlug": "lax",
+      "wordTitle": "lax",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:23:49.320Z"
+    },
+    {
+      "wordSlug": "marginalize",
+      "wordTitle": "marginalize",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:19.197Z"
+    },
+    {
+      "wordSlug": "panache",
+      "wordTitle": "panache",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:24.671Z"
+    },
+    {
+      "wordSlug": "plodding",
+      "wordTitle": "plodding",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:27.675Z"
+    },
+    {
+      "wordSlug": "prosaic",
+      "wordTitle": "prosaic",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:36.234Z"
+    },
+    {
+      "wordSlug": "remedial",
+      "wordTitle": "remedial",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:39.825Z"
+    },
+    {
+      "wordSlug": "restive",
+      "wordTitle": "restive",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:51.116Z"
+    },
+    {
+      "wordSlug": "sporadic",
+      "wordTitle": "sporadic",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:25:56.515Z"
+    },
+    {
+      "wordSlug": "stigmatize",
+      "wordTitle": "stigmatize",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:26:03.110Z"
+    },
+    {
+      "wordSlug": "undermine",
+      "wordTitle": "undermine",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:26:07.947Z"
+    },
+    {
+      "wordSlug": "utterly",
+      "wordTitle": "utterly",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:26:12.998Z"
+    },
+    {
+      "wordSlug": "weary",
+      "wordTitle": "weary",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:26:16.314Z"
+    },
+    {
+      "wordSlug": "zealous",
+      "wordTitle": "zealous",
+      "groupNumber": 5,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-25T12:26:21.503Z"
+    },
+    {
+      "wordSlug": "admonish",
+      "wordTitle": "admonish",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:42:58.399Z"
+    },
+    {
+      "wordSlug": "aesthetic",
+      "wordTitle": "aesthetic",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:43:05.361Z"
+    },
+    {
+      "wordSlug": "affectation",
+      "wordTitle": "affectation",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:43:38.115Z"
+    },
+    {
+      "wordSlug": "alleviate",
+      "wordTitle": "alleviate",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:43:45.190Z"
+    },
+    {
+      "wordSlug": "analogous",
+      "wordTitle": "analogous",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:43:50.560Z"
+    },
+    {
+      "wordSlug": "bolster",
+      "wordTitle": "bolster",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:43:53.438Z"
+    },
+    {
+      "wordSlug": "chauvinistic",
+      "wordTitle": "chauvinistic",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:44:06.446Z"
+    },
+    {
+      "wordSlug": "connoisseur",
+      "wordTitle": "connoisseur",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:44:11.867Z"
+    },
+    {
+      "wordSlug": "dissemble",
+      "wordTitle": "dissemble",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:44:21.762Z"
+    },
+    {
+      "wordSlug": "dogged",
+      "wordTitle": "dogged",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:44:28.569Z"
+    },
+    {
+      "wordSlug": "dupe",
+      "wordTitle": "dupe",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:03.151Z"
+    },
+    {
+      "wordSlug": "empirical",
+      "wordTitle": "empirical",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:08.843Z"
+    },
+    {
+      "wordSlug": "engender",
+      "wordTitle": "engender",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:13.512Z"
+    },
+    {
+      "wordSlug": "entitled",
+      "wordTitle": "entitled",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:17.661Z"
+    },
+    {
+      "wordSlug": "pertinacious",
+      "wordTitle": "pertinacious",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:30.644Z"
+    },
+    {
+      "wordSlug": "presumptuous",
+      "wordTitle": "presumptuous",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T05:45:38.796Z"
+    },
+    {
+      "wordSlug": "probity",
+      "wordTitle": "probity",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:44:01.371Z"
+    },
+    {
+      "wordSlug": "proliferate",
+      "wordTitle": "proliferate",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:44:07.439Z"
+    },
+    {
+      "wordSlug": "specious",
+      "wordTitle": "specious",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:44:14.085Z"
+    },
+    {
+      "wordSlug": "spurious",
+      "wordTitle": "spurious",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:44:53.269Z"
+    },
+    {
+      "wordSlug": "subjective",
+      "wordTitle": "subjective",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:44:59.871Z"
+    },
+    {
+      "wordSlug": "subvert",
+      "wordTitle": "subvert",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:45:05.692Z"
+    },
+    {
+      "wordSlug": "timorous",
+      "wordTitle": "timorous",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:45:15.452Z"
+    },
+    {
+      "wordSlug": "tortuous",
+      "wordTitle": "tortuous",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:45:19.861Z"
+    },
+    {
+      "wordSlug": "tractable",
+      "wordTitle": "tractable",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:45:24.467Z"
+    },
+    {
+      "wordSlug": "transient",
+      "wordTitle": "transient",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:45:47.297Z"
+    },
+    {
+      "wordSlug": "ubiquitous",
+      "wordTitle": "ubiquitous",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-24T07:46:02.067Z"
+    },
+    {
+      "wordSlug": "underscore",
+      "wordTitle": "underscore",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:46:07.179Z"
+    },
+    {
+      "wordSlug": "venal",
+      "wordTitle": "venal",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:46:14.240Z"
+    },
+    {
+      "wordSlug": "venerate",
+      "wordTitle": "venerate",
+      "groupNumber": 6,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-24T07:46:17.212Z"
+    },
+    {
+      "wordSlug": "appease",
+      "wordTitle": "appease",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:32.247Z"
+    },
+    {
+      "wordSlug": "arbitrary",
+      "wordTitle": "arbitrary",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:35.635Z"
+    },
+    {
+      "wordSlug": "archaic",
+      "wordTitle": "archaic",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:39.547Z"
+    },
+    {
+      "wordSlug": "clamorous",
+      "wordTitle": "clamorous",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:42.617Z"
+    },
+    {
+      "wordSlug": "dearth",
+      "wordTitle": "dearth",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:47.440Z"
+    },
+    {
+      "wordSlug": "explicable",
+      "wordTitle": "explicable",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:36:54.890Z"
+    },
+    {
+      "wordSlug": "hyperbole",
+      "wordTitle": "hyperbole",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:06:14.993Z"
+    },
+    {
+      "wordSlug": "immutable",
+      "wordTitle": "immutable",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:06:17.517Z"
+    },
+    {
+      "wordSlug": "indefatigable",
+      "wordTitle": "indefatigable",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T12:06:30.047Z"
+    },
+    {
+      "wordSlug": "indolent",
+      "wordTitle": "indolent",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:06:32.388Z"
+    },
+    {
+      "wordSlug": "insular",
+      "wordTitle": "insular",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:06:53.166Z"
+    },
+    {
+      "wordSlug": "intransigent",
+      "wordTitle": "intransigent",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:10:37.708Z"
+    },
+    {
+      "wordSlug": "intrepid",
+      "wordTitle": "intrepid",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:02.904Z"
+    },
+    {
+      "wordSlug": "irreverent",
+      "wordTitle": "irreverent",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:15.333Z"
+    },
+    {
+      "wordSlug": "loathe",
+      "wordTitle": "loathe",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:19.199Z"
+    },
+    {
+      "wordSlug": "malign",
+      "wordTitle": "malign",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:25.346Z"
+    },
+    {
+      "wordSlug": "malleable",
+      "wordTitle": "malleable",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:33.214Z"
+    },
+    {
+      "wordSlug": "neophyte",
+      "wordTitle": "neophyte",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:42.101Z"
+    },
+    {
+      "wordSlug": "plastic",
+      "wordTitle": "plastic",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:50:50.379Z"
+    },
+    {
+      "wordSlug": "platitude",
+      "wordTitle": "platitude",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:52:47.284Z"
+    },
+    {
+      "wordSlug": "prescient",
+      "wordTitle": "prescient",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:08.711Z"
+    },
+    {
+      "wordSlug": "pristine",
+      "wordTitle": "pristine",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:12.865Z"
+    },
+    {
+      "wordSlug": "reproach",
+      "wordTitle": "reproach",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:17.257Z"
+    },
+    {
+      "wordSlug": "robust",
+      "wordTitle": "robust",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:24.201Z"
+    },
+    {
+      "wordSlug": "salubrious",
+      "wordTitle": "salubrious",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:44.542Z"
+    },
+    {
+      "wordSlug": "sanction",
+      "wordTitle": "sanction",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:53:50.025Z"
+    },
+    {
+      "wordSlug": "sedulous",
+      "wordTitle": "sedulous",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:54:09.867Z"
+    },
+    {
+      "wordSlug": "soporific",
+      "wordTitle": "soporific",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:54:25.059Z"
+    },
+    {
+      "wordSlug": "stern",
+      "wordTitle": "stern",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:54:28.808Z"
+    },
+    {
+      "wordSlug": "tendentious",
+      "wordTitle": "tendentious",
+      "groupNumber": 7,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T12:55:13.781Z"
+    },
+    {
+      "wordSlug": "accentuate",
+      "wordTitle": "accentuate",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:07:41.331Z"
+    },
+    {
+      "wordSlug": "conjectural",
+      "wordTitle": "conjectural",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T09:07:53.986Z"
+    },
+    {
+      "wordSlug": "convivial",
+      "wordTitle": "convivial",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:00.372Z"
+    },
+    {
+      "wordSlug": "decadent",
+      "wordTitle": "decadent",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:08.010Z"
+    },
+    {
+      "wordSlug": "egregious",
+      "wordTitle": "egregious",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:13.520Z"
+    },
+    {
+      "wordSlug": "evanescent",
+      "wordTitle": "evanescent",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:22.898Z"
+    },
+    {
+      "wordSlug": "flamboyant",
+      "wordTitle": "flamboyant",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:27.878Z"
+    },
+    {
+      "wordSlug": "forestall",
+      "wordTitle": "forestall",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:41.323Z"
+    },
+    {
+      "wordSlug": "gainsay",
+      "wordTitle": "gainsay",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:53.385Z"
+    },
+    {
+      "wordSlug": "galvanize",
+      "wordTitle": "galvanize",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:08:58.250Z"
+    },
+    {
+      "wordSlug": "indiscriminate",
+      "wordTitle": "indiscriminate",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:09:06.481Z"
+    },
+    {
+      "wordSlug": "innocuous",
+      "wordTitle": "innocuous",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:09:13.865Z"
+    },
+    {
+      "wordSlug": "momentary",
+      "wordTitle": "momentary",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:12:40.638Z"
+    },
+    {
+      "wordSlug": "mundane",
+      "wordTitle": "mundane",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:12:44.128Z"
+    },
+    {
+      "wordSlug": "nettlesome",
+      "wordTitle": "nettlesome",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:12:54.571Z"
+    },
+    {
+      "wordSlug": "nullify",
+      "wordTitle": "nullify",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:12:58.076Z"
+    },
+    {
+      "wordSlug": "obviate",
+      "wordTitle": "obviate",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:13:11.043Z"
+    },
+    {
+      "wordSlug": "omnipresent",
+      "wordTitle": "omnipresent",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:13:22.133Z"
+    },
+    {
+      "wordSlug": "oust",
+      "wordTitle": "oust",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:13:39.275Z"
+    },
+    {
+      "wordSlug": "palpable",
+      "wordTitle": "palpable",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:14:03.284Z"
+    },
+    {
+      "wordSlug": "perfidy",
+      "wordTitle": "perfidy",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:14:28.133Z"
+    },
+    {
+      "wordSlug": "profuse",
+      "wordTitle": "profuse",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:22:16.421Z"
+    },
+    {
+      "wordSlug": "pugnacious",
+      "wordTitle": "pugnacious",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:22:38.434Z"
+    },
+    {
+      "wordSlug": "sagacious",
+      "wordTitle": "sagacious",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:22:55.645Z"
+    },
+    {
+      "wordSlug": "sanguine",
+      "wordTitle": "sanguine",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T09:31:09.716Z"
+    },
+    {
+      "wordSlug": "scant",
+      "wordTitle": "scant",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T09:31:13.881Z"
+    },
+    {
+      "wordSlug": "skullduggery",
+      "wordTitle": "skullduggery",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:31:19.322Z"
+    },
+    {
+      "wordSlug": "trivial",
+      "wordTitle": "trivial",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:31:23.743Z"
+    },
+    {
+      "wordSlug": "utilitarian",
+      "wordTitle": "utilitarian",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:31:34.128Z"
+    },
+    {
+      "wordSlug": "vapid",
+      "wordTitle": "vapid",
+      "groupNumber": 8,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T09:31:37.835Z"
+    },
+    {
+      "wordSlug": "boorish",
+      "wordTitle": "boorish",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-19T12:26:04.461Z"
+    },
+    {
+      "wordSlug": "brook",
+      "wordTitle": "brook",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 3,
+      "updatedAt": "2026-11-19T12:26:13.520Z"
+    },
+    {
+      "wordSlug": "circumspect",
+      "wordTitle": "circumspect",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-19T12:26:30.323Z"
+    },
+    {
+      "wordSlug": "comity",
+      "wordTitle": "comity",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-19T12:26:37.246Z"
+    },
+    {
+      "wordSlug": "commensurate",
+      "wordTitle": "commensurate",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:32:45.522Z"
+    },
+    {
+      "wordSlug": "cordial",
+      "wordTitle": "cordial",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:32:57.134Z"
+    },
+    {
+      "wordSlug": "deleterious",
+      "wordTitle": "deleterious",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:33:10.396Z"
+    },
+    {
+      "wordSlug": "dichotomy",
+      "wordTitle": "dichotomy",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-20T11:33:20.625Z"
+    },
+    {
+      "wordSlug": "edify",
+      "wordTitle": "edify",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:40:34.417Z"
+    },
+    {
+      "wordSlug": "elicit",
+      "wordTitle": "elicit",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T06:08:43.780Z"
+    },
+    {
+      "wordSlug": "erudite",
+      "wordTitle": "erudite",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-23T06:08:52.973Z"
+    },
+    {
+      "wordSlug": "fecund",
+      "wordTitle": "fecund",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:43:07.981Z"
+    },
+    {
+      "wordSlug": "feeble",
+      "wordTitle": "feeble",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:43:13.987Z"
+    },
+    {
+      "wordSlug": "felicitous",
+      "wordTitle": "felicitous",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:43:33.056Z"
+    },
+    {
+      "wordSlug": "forbear",
+      "wordTitle": "forbear",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:21.861Z"
+    },
+    {
+      "wordSlug": "haphazard",
+      "wordTitle": "haphazard",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:28.554Z"
+    },
+    {
+      "wordSlug": "hodgepodge",
+      "wordTitle": "hodgepodge",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:35.885Z"
+    },
+    {
+      "wordSlug": "impede",
+      "wordTitle": "impede",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:38.729Z"
+    },
+    {
+      "wordSlug": "impetuous",
+      "wordTitle": "impetuous",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:49.977Z"
+    },
+    {
+      "wordSlug": "irascible",
+      "wordTitle": "irascible",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:58:54.771Z"
+    },
+    {
+      "wordSlug": "mercenary",
+      "wordTitle": "mercenary",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:59:04.072Z"
+    },
+    {
+      "wordSlug": "meticulous",
+      "wordTitle": "meticulous",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-20T11:59:11.287Z"
+    },
+    {
+      "wordSlug": "mordant",
+      "wordTitle": "mordant",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:42:15.537Z"
+    },
+    {
+      "wordSlug": "outstrip",
+      "wordTitle": "outstrip",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:42:23.063Z"
+    },
+    {
+      "wordSlug": "precarious",
+      "wordTitle": "precarious",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:42:27.737Z"
+    },
+    {
+      "wordSlug": "quirky",
+      "wordTitle": "quirky",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:42:35.018Z"
+    },
+    {
+      "wordSlug": "repudiate",
+      "wordTitle": "repudiate",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:42:53.951Z"
+    },
+    {
+      "wordSlug": "tact",
+      "wordTitle": "tact",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:43:05.488Z"
+    },
+    {
+      "wordSlug": "trifling",
+      "wordTitle": "trifling",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:43:08.918Z"
+    },
+    {
+      "wordSlug": "turbulent",
+      "wordTitle": "turbulent",
+      "groupNumber": 9,
+      "dayNumber": 9,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-23T05:43:14.967Z"
+    },
+    {
+      "wordSlug": "appease",
+      "wordTitle": "appease",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:42:52.289Z"
+    },
+    {
+      "wordSlug": "arbitrary",
+      "wordTitle": "arbitrary",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:42:54.871Z"
+    },
+    {
+      "wordSlug": "archaic",
+      "wordTitle": "archaic",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:42:57.538Z"
+    },
+    {
+      "wordSlug": "clamorous",
+      "wordTitle": "clamorous",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:42:59.933Z"
+    },
+    {
+      "wordSlug": "dearth",
+      "wordTitle": "dearth",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:43:13.174Z"
+    },
+    {
+      "wordSlug": "explicable",
+      "wordTitle": "explicable",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:43:15.775Z"
+    },
+    {
+      "wordSlug": "hyperbole",
+      "wordTitle": "hyperbole",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T12:43:21.179Z"
+    },
+    {
+      "wordSlug": "immutable",
+      "wordTitle": "immutable",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:43:31.711Z"
+    },
+    {
+      "wordSlug": "indefatigable",
+      "wordTitle": "indefatigable",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:43:35.413Z"
+    },
+    {
+      "wordSlug": "insular",
+      "wordTitle": "insular",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:12.917Z"
+    },
+    {
+      "wordSlug": "intransigent",
+      "wordTitle": "intransigent",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:17.895Z"
+    },
+    {
+      "wordSlug": "intrepid",
+      "wordTitle": "intrepid",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:39.106Z"
+    },
+    {
+      "wordSlug": "irreverent",
+      "wordTitle": "irreverent",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:44.390Z"
+    },
+    {
+      "wordSlug": "loathe",
+      "wordTitle": "loathe",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:48.098Z"
+    },
+    {
+      "wordSlug": "malign",
+      "wordTitle": "malign",
+      "groupNumber": 7,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T12:44:56.575Z"
+    },
+    {
+      "wordSlug": "accentuate",
+      "wordTitle": "accentuate",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:10.410Z"
+    },
+    {
+      "wordSlug": "conjectural",
+      "wordTitle": "conjectural",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:36:11.765Z"
+    },
+    {
+      "wordSlug": "convivial",
+      "wordTitle": "convivial",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:18.815Z"
+    },
+    {
+      "wordSlug": "decadent",
+      "wordTitle": "decadent",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:27.691Z"
+    },
+    {
+      "wordSlug": "egregious",
+      "wordTitle": "egregious",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:34.540Z"
+    },
+    {
+      "wordSlug": "evanescent",
+      "wordTitle": "evanescent",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:36.432Z"
+    },
+    {
+      "wordSlug": "flamboyant",
+      "wordTitle": "flamboyant",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:36:41.597Z"
+    },
+    {
+      "wordSlug": "forestall",
+      "wordTitle": "forestall",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:36:53.080Z"
+    },
+    {
+      "wordSlug": "gainsay",
+      "wordTitle": "gainsay",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:37:49.612Z"
+    },
+    {
+      "wordSlug": "galvanize",
+      "wordTitle": "galvanize",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:37:50.874Z"
+    },
+    {
+      "wordSlug": "indiscriminate",
+      "wordTitle": "indiscriminate",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:37:53.890Z"
+    },
+    {
+      "wordSlug": "innocuous",
+      "wordTitle": "innocuous",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:37:59.843Z"
+    },
+    {
+      "wordSlug": "momentary",
+      "wordTitle": "momentary",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:38:03.590Z"
+    },
+    {
+      "wordSlug": "mundane",
+      "wordTitle": "mundane",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:38:09.340Z"
+    },
+    {
+      "wordSlug": "nettlesome",
+      "wordTitle": "nettlesome",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:15:29.492Z"
+    },
+    {
+      "wordSlug": "nullify",
+      "wordTitle": "nullify",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:15:34.355Z"
+    },
+    {
+      "wordSlug": "obviate",
+      "wordTitle": "obviate",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:15:39.142Z"
+    },
+    {
+      "wordSlug": "omnipresent",
+      "wordTitle": "omnipresent",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:15:58.487Z"
+    },
+    {
+      "wordSlug": "oust",
+      "wordTitle": "oust",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:16:01.960Z"
+    },
+    {
+      "wordSlug": "palpable",
+      "wordTitle": "palpable",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:16:05.608Z"
+    },
+    {
+      "wordSlug": "perfidy",
+      "wordTitle": "perfidy",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:16:17.098Z"
+    },
+    {
+      "wordSlug": "profuse",
+      "wordTitle": "profuse",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:16:21.380Z"
+    },
+    {
+      "wordSlug": "pugnacious",
+      "wordTitle": "pugnacious",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 3,
+      "updatedAt": "2026-11-30T10:17:05.417Z"
+    },
+    {
+      "wordSlug": "sagacious",
+      "wordTitle": "sagacious",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T10:17:06.225Z"
+    },
+    {
+      "wordSlug": "sanguine",
+      "wordTitle": "sanguine",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T10:17:06.557Z"
+    },
+    {
+      "wordSlug": "scant",
+      "wordTitle": "scant",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:17:10.875Z"
+    },
+    {
+      "wordSlug": "skullduggery",
+      "wordTitle": "skullduggery",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:17:17.512Z"
+    },
+    {
+      "wordSlug": "trivial",
+      "wordTitle": "trivial",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:17:38.076Z"
+    },
+    {
+      "wordSlug": "utilitarian",
+      "wordTitle": "utilitarian",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:17:52.552Z"
+    },
+    {
+      "wordSlug": "vapid",
+      "wordTitle": "vapid",
+      "groupNumber": 8,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T10:18:05.431Z"
+    },
+    {
+      "wordSlug": "boorish",
+      "wordTitle": "boorish",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:44.405Z"
+    },
+    {
+      "wordSlug": "brook",
+      "wordTitle": "brook",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 3,
+      "updatedAt": "2026-11-30T09:24:44.985Z"
+    },
+    {
+      "wordSlug": "circumspect",
+      "wordTitle": "circumspect",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:46.780Z"
+    },
+    {
+      "wordSlug": "comity",
+      "wordTitle": "comity",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:47.093Z"
+    },
+    {
+      "wordSlug": "commensurate",
+      "wordTitle": "commensurate",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:47.321Z"
+    },
+    {
+      "wordSlug": "cordial",
+      "wordTitle": "cordial",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:48.940Z"
+    },
+    {
+      "wordSlug": "deleterious",
+      "wordTitle": "deleterious",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:49.415Z"
+    },
+    {
+      "wordSlug": "dichotomy",
+      "wordTitle": "dichotomy",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:49.770Z"
+    },
+    {
+      "wordSlug": "edify",
+      "wordTitle": "edify",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:50.473Z"
+    },
+    {
+      "wordSlug": "elicit",
+      "wordTitle": "elicit",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:51.171Z"
+    },
+    {
+      "wordSlug": "erudite",
+      "wordTitle": "erudite",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:51.384Z"
+    },
+    {
+      "wordSlug": "fecund",
+      "wordTitle": "fecund",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:52.501Z"
+    },
+    {
+      "wordSlug": "feeble",
+      "wordTitle": "feeble",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:54.294Z"
+    },
+    {
+      "wordSlug": "felicitous",
+      "wordTitle": "felicitous",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:54.667Z"
+    },
+    {
+      "wordSlug": "forbear",
+      "wordTitle": "forbear",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:55.114Z"
+    },
+    {
+      "wordSlug": "haphazard",
+      "wordTitle": "haphazard",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:57.989Z"
+    },
+    {
+      "wordSlug": "hodgepodge",
+      "wordTitle": "hodgepodge",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:58.831Z"
+    },
+    {
+      "wordSlug": "impede",
+      "wordTitle": "impede",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:59.376Z"
+    },
+    {
+      "wordSlug": "impetuous",
+      "wordTitle": "impetuous",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:23:41.990Z"
+    },
+    {
+      "wordSlug": "irascible",
+      "wordTitle": "irascible",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:23:48.830Z"
+    },
+    {
+      "wordSlug": "mercenary",
+      "wordTitle": "mercenary",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:23:51.593Z"
+    },
+    {
+      "wordSlug": "meticulous",
+      "wordTitle": "meticulous",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:23:54.361Z"
+    },
+    {
+      "wordSlug": "mordant",
+      "wordTitle": "mordant",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "R",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:11.007Z"
+    },
+    {
+      "wordSlug": "outstrip",
+      "wordTitle": "outstrip",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 2,
+      "updatedAt": "2026-11-30T09:24:12.890Z"
+    },
+    {
+      "wordSlug": "precarious",
+      "wordTitle": "precarious",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:16.782Z"
+    },
+    {
+      "wordSlug": "quirky",
+      "wordTitle": "quirky",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:20.073Z"
+    },
+    {
+      "wordSlug": "repudiate",
+      "wordTitle": "repudiate",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:23.281Z"
+    },
+    {
+      "wordSlug": "tact",
+      "wordTitle": "tact",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:31.939Z"
+    },
+    {
+      "wordSlug": "trifling",
+      "wordTitle": "trifling",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:36.064Z"
+    },
+    {
+      "wordSlug": "turbulent",
+      "wordTitle": "turbulent",
+      "groupNumber": 9,
+      "dayNumber": 10,
+      "status": "G",
+      "bookmarked": false,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-30T09:24:39.099Z"
+    },
+    {
+      "wordSlug": "capricious",
+      "wordTitle": "capricious",
+      "groupNumber": 1,
+      "dayNumber": 34,
+      "status": "G",
+      "bookmarked": true,
+      "reviewCount": 1,
+      "updatedAt": "2026-11-19T12:10:30.800Z"
+    }
+  ]
+}

@@ -100,6 +100,38 @@ node apps/server/src/test_api.js
 
 ---
 
+## 💾 Exporting & Importing Data Across Laptops
+
+You can export all your review progress, custom word notes, and settings to a portable JSON file (`vocab_mountain_backup.json`) to transfer your data to any laptop or create backups:
+
+### Method 1: Command Line (One-liner)
+
+**On your current laptop:**
+```bash
+./export_data.sh
+# or from inside vocab_mountain_app:
+npm run db:export
+```
+This generates `vocab_mountain_backup.json` containing all 72+ notes, 340+ reviews, and current day settings.
+
+**On the new laptop:**
+1. Clone the repo (or copy `vocab_mountain_backup.json` into the repo root).
+2. Run:
+```bash
+./import_data.sh
+# or from inside vocab_mountain_app:
+npm run db:import
+```
+The script automatically detects the active database (PostgreSQL or SQLite), restores all reviews, notes, and settings, and mirrors them to both engines for zero-friction portability.
+
+### Method 2: Web UI (1-Click)
+1. In the top bar, click the **Options** gear (`⚙️`).
+2. Under **Backup & Device Transfer**:
+   - Click **📥 Export Backup (JSON)** to download your backup.
+   - Click **📤 Import Backup (JSON)** to upload and restore on any laptop.
+
+---
+
 ## ⌨️ Keyboard Shortcut Cheatsheet
 
 | Key | Action | Color / Behavior |

@@ -91,3 +91,7 @@ Or with Docker Compose:
 cd vocab_mountain_app && docker compose up --build
 ```
 Access the application at `http://localhost:4000`. Full documentation in [vocab_mountain_app/README.md](file:///home/aryansinghal/Desktop/vocab/vocab_mountain_app/README.md).
+
+### Transferring Database Progress Across Laptops:
+- **Export data**: Run `./export_data.sh` to generate `vocab_mountain_backup.json`.
+- **Import data**: Copy `vocab_mountain_backup.json` to the other laptop and run `./import_data.sh`.

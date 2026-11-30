@@ -1156,6 +1156,21 @@ class VocabMountainApp {
             </p>
 
             <hr>
+            <p><strong>Backup & Device Transfer</strong></p>
+            <p style="font-size: 13px; color: #64748B; margin-bottom: 10px;">
+              Export your review progress, custom notes, and settings to a JSON file to transfer between laptops or keep a safe backup.
+            </p>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+              <a href="${api.getExportBackupUrl()}" download="vocab_mountain_backup.json" class="btn-reset-toolbar" id="btnExportBackup" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; color: inherit;">
+                📥 Export Backup (JSON)
+              </a>
+              <label class="btn-reset-toolbar" style="cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                📤 Import Backup (JSON)
+                <input type="file" id="inputImportBackup" accept=".json" style="display: none;">
+              </label>
+            </div>
+
+            <hr>
             <p><strong>Reset Word Colors & Ratings</strong></p>
             <p style="font-size: 13px; color: #64748B; margin-bottom: 10px;">
               Reset ratings for the current day or clear all word ratings across the entire vocabulary mountain.
@@ -1381,6 +1396,23 @@ class VocabMountainApp {
     document.getElementById('btnModalNextWord')?.addEventListener('click', () => this.handleNavigate('down'));
 
     // Options Modal
+    document.getElementById('inputImportBackup')?.addEventListener('change', async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+
+      try {
+        const text = await file.text();
+        const json = JSON.parse(text);
+        this.showToast('Importing backup...');
+        const res = await api.importBackup(json);
+        this.showToast(`Restored ${res.restoredNotesCount} notes and ${res.restoredReviewsCount} reviews!`);
+        this.closeAllModals();
+        await this.loadDay(this.dayNumber);
+      } catch (err) {
+        alert('Failed to import backup: ' + err.message);
+      }
+    });
+
     document.getElementById('btnOptResetDay')?.addEventListener('click', () => {
       this.resetDayRatings();
       this.closeAllModals();

@@ -171,6 +171,23 @@ async function runTests() {
     // Restore note
     await mockRequest('POST', '/api/words/5/notes', { notes: initialWord5Note });
 
+    // 11. Backup Export Endpoint Test
+    const exportRes = await mockRequest('GET', '/api/backup/export');
+    console.log('✓ Export Backup endpoint:', Array.isArray(exportRes.json?.notes) ? 'PASSED' : 'FAILED');
+    if (!Array.isArray(exportRes.json?.notes) || exportRes.json.notes.length === 0) {
+      throw new Error('Export returned invalid or empty notes');
+    }
+
+    // 12. Backup Import Endpoint Test
+    const importRes = await mockRequest('POST', '/api/backup/import', exportRes.json);
+    console.log('✓ Import Backup endpoint:', importRes.json?.success ? 'PASSED' : 'FAILED');
+    if (!importRes.json?.success) {
+      throw new Error('Import failed to process backup payload');
+    }
+
+    // Restore settings current_day to what it was before test
+    await db.run('UPDATE user_settings SET current_day = ? WHERE id = 1', [exportRes.json.settings.current_day || 10]);
+
     console.log('\n========================================');
     console.log('🎉 ALL INTEGRATION TESTS PASSED 100%!');
     console.log('========================================\n');

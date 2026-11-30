@@ -9,6 +9,8 @@
     "dev": "node apps/server/src/index.js",
     "dev:server": "node apps/server/src/index.js",
     "db:seed": "node apps/server/src/seed.js",
+    "db:export": "node scripts/export_data.js",
+    "db:import": "node scripts/import_data.js",
     "docker:up": "docker compose up --build",
     "docker:db": "docker compose up db -d",
     "docker:down": "docker compose down"

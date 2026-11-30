@@ -79,6 +79,20 @@ export const api = {
     });
     if (!res.ok) throw new Error('Failed to save notes');
     return await res.json();
+  },
+
+  getExportBackupUrl() {
+    return `${BASE_URL}/api/backup/export`;
+  },
+
+  async importBackup(data) {
+    const res = await fetch(`${BASE_URL}/api/backup/import`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    if (!res.ok) throw new Error('Failed to import backup data');
+    return await res.json();
   }
 };
 

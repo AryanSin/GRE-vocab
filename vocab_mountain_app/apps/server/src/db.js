@@ -207,6 +207,11 @@ export class Database {
     }
   }
 
+  formatSqliteParams(params) {
+    if (!Array.isArray(params)) return params;
+    return params.map(p => (typeof p === 'boolean' ? (p ? 1 : 0) : p));
+  }
+
   async query(sql, params = []) {
     await this.ensureInit();
     if (this.mode === 'postgres') {
@@ -214,8 +219,9 @@ export class Database {
       const res = await this.pgPool.query(pgSql, params);
       return res.rows;
     } else {
+      const sqliteParams = this.formatSqliteParams(params);
       const stmt = this.sqlite.prepare(sql);
-      return stmt.all(...params);
+      return stmt.all(...sqliteParams);
     }
   }
 
@@ -226,8 +232,9 @@ export class Database {
       const res = await this.pgPool.query(pgSql, params);
       return res.rows.length > 0 ? res.rows[0] : null;
     } else {
+      const sqliteParams = this.formatSqliteParams(params);
       const stmt = this.sqlite.prepare(sql);
-      const rows = stmt.all(...params);
+      const rows = stmt.all(...sqliteParams);
       return rows.length > 0 ? rows[0] : null;
     }
   }
@@ -245,8 +252,9 @@ export class Database {
         lastInsertRowid: res.rows?.[0]?.id || null,
       };
     } else {
+      const sqliteParams = this.formatSqliteParams(params);
       const stmt = this.sqlite.prepare(sql);
-      return stmt.run(...params);
+      return stmt.run(...sqliteParams);
     }
   }
 

@@ -1,4 +1,5 @@
 import db from './db.js';
+import { exportData, importData } from './backup.js';
 
 export async function handleApiRoutes(req, res, url) {
   const method = req.method;
@@ -396,6 +397,24 @@ export async function handleApiRoutes(req, res, url) {
       ]);
 
       return sendJson({ success: true });
+    }
+
+    // 10. Backup & Restore Endpoints
+    if (method === 'GET' && pathname === '/api/backup/export') {
+      const data = await exportData();
+      const filename = `vocab_mountain_backup_${new Date().toISOString().slice(0, 10)}.json`;
+      res.writeHead(200, {
+        'Content-Type': 'application/json',
+        'Content-Disposition': `attachment; filename="${filename}"`,
+        'Access-Control-Allow-Origin': '*',
+      });
+      return res.end(JSON.stringify(data, null, 2));
+    }
+
+    if (method === 'POST' && pathname === '/api/backup/import') {
+      const body = await readBody();
+      const result = await importData(body);
+      return sendJson(result);
     }
 
     // Fallback 404 for unknown API route
